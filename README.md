@@ -3,7 +3,7 @@
 
 # Data Science Research with Python
 
-A hands-on learning repository for **Jupyter Notebooks**, **Python basics**, and **NumPy** fundamentals.
+A hands-on learning repository for **Jupyter Notebooks**, **Python basics**, **NumPy** fundamentals, and multi-dimensional array practice.
 
 [![Python](https://img.shields.io/badge/Python-3.14%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)](https://jupyter.org/)
@@ -36,7 +36,7 @@ A hands-on learning repository for **Jupyter Notebooks**, **Python basics**, and
 
 ## About
 
-This is a personal educational project created while learning data science and scientific computing with Python. It contains a collection of Jupyter notebooks that explore Python syntax, built-in modules, package management inside notebooks, and the basics of NumPy arrays.
+This is a personal educational project created while learning data science and scientific computing with Python. It contains a collection of Jupyter notebooks that explore Python syntax, built-in modules, package management inside notebooks, and NumPy arrays from one-dimensional arrays up to multi-dimensional exercises.
 
 The goal is to keep everything organized in one place and provide a clear starting point for anyone who wants to follow the same learning path.
 
@@ -46,7 +46,9 @@ The goal is to keep everything organized in one place and provide a clear starti
 
 - Step-by-step Jupyter notebooks for beginners
 - Examples of Python variables, built-in modules, and package installation
-- NumPy one-dimensional array exercises
+- NumPy 1D, 2D, and 3D array exercises
+- Array generation with `arange`, `reshape`, `zeros`, `ones`, and random sampling
+- Practice exercises for shopping totals, blog stats, order batches, ratings, and stock prices
 - Clear folder structure separating Jupyter basics from NumPy practice
 - Ready-to-use virtual environment setup instructions
 
@@ -58,16 +60,25 @@ The goal is to keep everything organized in one place and provide a clear starti
 .
 ├── .gitignore
 ├── 1. Jupyter/
-│   ├── First Notebook.ipynb          # Notebook cells, variables, markdown sections
-│   ├── Second Notebook.ipynb         # Working with the os module and environment
-│   ├── Third Notebook.ipynb          # Installing packages and HTTP requests
-│   ├── start.txt                     # Jupyter setup commands
-│   └── untitled.md                   # Draft markdown file
-├── assets/
-│   ├── banner.svg                    # Main project banner
-│   └── banner-numpy.svg              # NumPy section banner
+│   ├── First Notebook.ipynb            # Notebook cells, variables, markdown sections
+│   ├── Second Notebook.ipynb           # Working with the os module and environment
+│   ├── Third Notebook.ipynb             # Installing packages and HTTP requests
+│   ├── start.md                         # Jupyter setup guide
+│   ├── start.txt                        # Jupyter setup commands
+│   └── untitled.md                      # Draft markdown file
 ├── 2. NumPy/
-│   └── NumPy One Dimension.ipynb     # 1D NumPy arrays: shape, dtype, indexing
+│   ├── NumPy One Dimension.ipynb        # 1D arrays: shape, dtype, indexing, itemsize
+│   ├── NumPy One Dimension Ex.ipynb     # 1D array exercises: shopping, blog stats, batches, ratings
+│   ├── NumPy Arange and Reshape.ipynb   # arange, reshape, flatten, random arrays
+│   ├── NumPy Random.ipynb               # zeros, ones, random, seed, randint, uniform, choice
+│   ├── NumPy Two Dimension.ipynb        # 2D arrays, indexing, concatenation
+│   ├── NumPy Two Dimension Ex.ipynb   # 3D stock-price array exercise
+│   └── NumPy Еhree Dimension Ex.ipynb  # Aggregation with axis: sum, mean, max on 2D arrays
+├── assets/
+│   ├── banner.svg                       # Main project banner
+│   └── banner-numpy.svg                 # NumPy section banner
+├── NumPy Ex.ipynb                       # Extra NumPy exercises (root-level practice)
+├── NumPy One Dimension.ipynb            # Duplicate root-level quick reference
 └── README.md
 ```
 
@@ -103,7 +114,7 @@ The goal is to keep everything organized in one place and provide a clear starti
    python -m pip install notebook
    ```
 
-For the global JupyterLab installation, see the [Jupyter installation guide](https://jupyter.org/install).
+For a global JupyterLab installation, see the [Jupyter installation guide](https://jupyter.org/install).
 
 ### Run Jupyter
 
@@ -123,12 +134,19 @@ python -m jupyterlab
 
 ## Topics Covered
 
-| Notebook                    | Topic                                                                                              |
-| --------------------------- | -------------------------------------------------------------------------------------------------- |
-| `First Notebook.ipynb`      | Jupyter interface, code cells, variables, markdown headings                                        |
-| `Second Notebook.ipynb`     | Python `os` module, environment variables, built-in functions                                      |
-| `Third Notebook.ipynb`      | Installing packages in notebooks, importing `openai`/`flask`, HTTP requests with `requests`        |
+| Notebook | Topic |
+| --- | --- |
+| `First Notebook.ipynb` | Jupyter interface, code cells, variables, markdown headings |
+| `Second Notebook.ipynb` | Python `os` module, environment variables, built-in functions |
+| `Third Notebook.ipynb` | Installing packages in notebooks, importing `openai`/`flask`, HTTP requests with `requests` |
 | `NumPy One Dimension.ipynb` | Creating 1D arrays, sorting, indexing, `shape`, `ndim`, `size`, `dtype`, `itemsize`, type coercion |
+| `NumPy One Dimension Ex.ipynb` | 1D practice: shopping totals, blog stats, splitting arrays, rating filters |
+| `NumPy Arange and Reshape.ipynb` | `np.arange`, `reshape`, `flatten`, multi-dimensional arrays, seeded random |
+| `NumPy Random.ipynb` | `zeros`, `ones`, `random`, `seed`, `randint`, `uniform`, `choice` |
+| `NumPy Two Dimension.ipynb` | 2D arrays, element-wise math, indexing, concatenation along axes |
+| `NumPy Two Dimension Ex.ipynb` | 3D stock price simulation with nested loops over companies, days, and price types |
+| `NumPy Еhree Dimension Ex.ipynb` | Aggregation with `axis`: `sum`, `mean`, `max` across rows and categories |
+| `NumPy Ex.ipynb` | Extra root-level NumPy exercises |
 
 ---
 
@@ -144,6 +162,7 @@ python -m jupyterlab
 
 - [Python](https://www.python.org/)
 - [Jupyter Notebook](https://jupyter.org/)
+- [JupyterLab](https://jupyterlab.readthedocs.io/)
 - [NumPy](https://numpy.org/)
 - [Requests](https://requests.readthedocs.io/)
 - [Flask](https://flask.palletsprojects.com/) (installed in notebook)
